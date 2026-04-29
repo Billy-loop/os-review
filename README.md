@@ -1,1 +1,1 @@
-All slide is from the course Operating systems(University of Edinburgh).
+All slides are from the Operating Systems course at the University of Edinburgh.
