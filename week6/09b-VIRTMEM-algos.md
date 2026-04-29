@@ -1,0 +1,1 @@
+![](assets/09b-VIRTMEM-algos/file-20260428180537854.pdf)

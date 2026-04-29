@@ -1,0 +1,1 @@
+![](assets/09a-VIRTMEM-virtmem/file-20260428180523041.pdf)
